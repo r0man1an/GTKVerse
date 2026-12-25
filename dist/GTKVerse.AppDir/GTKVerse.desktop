@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=GTKVerse
+Comment=Verse of the day
+Exec=gtkverse
+Icon=gtkverse
+Type=Application
+Categories=Utility;
+StartupWMClass=dev.fcnst.gtkverse

@@ -1,0 +1,12 @@
+#!/bin/bash
+SELF=$(readlink -f "$0")
+HERE=${SELF%/*}
+export PATH="${HERE}/usr/bin:${PATH}"
+
+if [ -e "${HERE}/usr/lib/libgtk-4.so.1" ]; then
+    export PUREGOTK_LIB_FOLDER="${HERE}/usr/lib"
+    export LD_LIBRARY_PATH="${HERE}/usr/lib${LD_LIBRARY_PATH:+:${LD_LIBRARY_PATH}}"
+    export XDG_DATA_DIRS="${HERE}/usr/share:${XDG_DATA_DIRS:-/usr/local/share:/usr/share}"
+fi
+
+exec "${HERE}/usr/bin/gtkverse" "$@"
