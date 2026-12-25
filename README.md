@@ -1,4 +1,4 @@
-**GTKVerse* is a small & very lightweight GTK4 / labadwaita app that ust displays the current Verse of the day 
+**GTKVerse** is a small & very lightweight GTK4 / labadwaita app that ust displays the current Verse of the day 
 using the YouVersion API. Nothing more, nothing less.
 
 ### TODO
